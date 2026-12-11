@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/yamongsecurity/.github/main/profile/assets/banner.png" alt="Yamong Security" width="100%" />
+
 # Yamong Security
 
 **Least-privilege access and data protection for enterprise AI agents**
@@ -16,27 +18,65 @@ Employees no longer just use software handed to them. They build and run their o
 
 **Yamong Security** maps every AI tool and agent in use, shows what data each one can reach, and enforces least-privilege guardrails, so security doesn't slow down AI adoption.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/yamongsecurity/.github/main/profile/assets/hero.webp" alt="Yamong view of AI agents used by engineering, finance, support and sales teams" width="90%" />
+</p>
+
 > Governed AI is AI your teams can trust with real work.
 
-## 🧩 Five modular products, from discovery to data protection
+## 🧩 What you can do with Yamong
 
-| # | Stage | Product | What it does |
-|---|-------|---------|--------------|
-| 01 | Discover | [**AI Discovery**](https://yamong.io/products/ai-discovery) | Map every AI tool and agent across your company, including shadow AI |
-| 02 | Govern | [**AI Identity**](https://yamong.io/products/ai-identity) | Assign each agent an identity and a permission ceiling |
-| 03 | Assess | [**AI-SPM**](https://yamong.io/products/ai-spm) | Uncover over-privileged agents and risky data paths |
-| 04 | Enforce | [**Security Gateway**](https://yamong.io/products/ai-guardrail) | Block out-of-scope actions before they execute |
-| 05 | Protect data | [**AI DLP**](https://yamong.io/products/ai-dlp) | Protect sensitive data sent to external AI with **SYMMETRA** |
+Five modular products cover the path from discovery to data protection. Each one stands on its own, so you can start with the one you need most.
 
-Each module stands on its own. Start with the one you need most.
+### 01 · AI Discovery: find every AI in your company
+
+- Collect execution traces from endpoints and servers, plus asset data from cloud management APIs
+- Detect coding agents, internal agents, MCP servers, and custom bots, including unapproved shadow AI
+- Review evidence such as version, OS user, and observed path for each asset
+- Record an owner and policy status for every confirmed asset in one inventory
+
+<p align="center"><img src="https://raw.githubusercontent.com/yamongsecurity/.github/main/profile/assets/ai-discovery.png" alt="AI Discovery console" width="85%" /></p>
+
+### 02 · AI Identity: give each agent an identity and a permission ceiling
+
+- Connect your enterprise IdP to confirm each agent's owner and business responsibility
+- Get a proposed role (tools and paths) based on what the agent is meant to do
+- Register only what fits within the employee's maximum permissions and organization prohibitions
+- Tune the baseline from real usage history, with every change recorded
+
+<p align="center"><img src="https://raw.githubusercontent.com/yamongsecurity/.github/main/profile/assets/ai-identity.png" alt="AI Identity console" width="85%" /></p>
+
+### 03 · AI-SPM: uncover over-privileged agents and risky data paths
+
+- Gather agents, roles, external identities (such as AWS IAM and GitHub), and connected resources
+- See how an agent connects through its role and identity to business assets in one relationship graph
+- Inspect the IAM roles, policies, and bindings behind each path
+- Prioritize which paths to review by combining asset sensitivity with permission evidence
+
+<p align="center"><img src="https://raw.githubusercontent.com/yamongsecurity/.github/main/profile/assets/ai-spm.png" alt="AI-SPM relationship graph" width="60%" /></p>
+
+### 04 · Security Gateway: block out-of-scope actions before they execute
+
+- Limit each request to the tools registered for the agent
+- Define the tools, files, and paths that a specific request actually needs
+- Compare the tool calls the LLM returns against that scope, and hold anything outside it
+- Explain why a call was held, recheck the revision, and forward it once it fits
+
+<p align="center"><img src="https://raw.githubusercontent.com/yamongsecurity/.github/main/profile/assets/security-gateway.png" alt="Security Gateway revising an out-of-scope call" width="85%" /></p>
+
+### 05 · AI DLP: protect sensitive data sent to external AI with SYMMETRA
+
+- Employees type as usual in commercial AI tools, without stripping names or figures
+- The gateway detects sensitive spans such as company names, people, and amounts
+- Each span is swapped for a realistic substitute that fits the sentence, instead of a context-breaking `[MASK]`
+- The external AI only sees substitutes; originals are restored inside your network
 
 ## 🔍 What makes Yamong different
 
 **What AI says and what AI actually does are different things.**
 
-- **Runtime visibility.** Trace each prompt through shell, file, and network actions to verify execution stayed in scope (Linux BPF, macOS SysExt, Windows WFP).
-- **Task-level guardrails on top of your IAM.** Keep your existing permissions and add one more layer: what the agent may do for *this specific request*, within your corporate IdP caps.
-- **SYMMETRA data protection.** Swap sensitive terms before they leave, then restore them inside your network, instead of breaking context with `[MASK]`.
+- **Runtime visibility.** Link every prompt to the shell, file, and network actions it triggers (Linux BPF, macOS SysExt, Windows WFP), and catch file reads and outbound calls hidden behind chat output.
+- **Task-level guardrails on top of your IAM.** Keep your existing permissions and add one more layer: what the agent may do for *this specific request*, including actions triggered by indirect prompt injection.
 - **Local LLMs and custom agents.** Endpoint OS connection control linked with the gateway covers what API proxies miss.
 
 ## 🛡️ Built for enterprise
@@ -57,13 +97,13 @@ Co-founders **Changhyun Lee** (CEO) and **Yejun Ko** were both named among **Sou
 
 사용 중인 AI 현황과 접근 범위를 확인하고, 업무에 필요한 권한과 보호 정책을 적용합니다. 미승인 외부 AI 접속 차단부터 사내 데이터 접근 통제까지 단계별로 도입할 수 있습니다.
 
-| 단계 | 제품 | 설명 |
+| 단계 | 제품 | 할 수 있는 일 |
 |------|------|------|
-| 발견 | AI Discovery | 우리 회사에서 쓰이는 AI 현황 파악 |
-| 권한 | AI Identity | Agent별 소유자와 권한 상한 설정 |
-| 점검 | AI-SPM | 불필요한 권한과 위험 경로 점검 |
-| 통제 | Security Gateway | 요청 범위를 벗어난 행동만 실행 전 차단 |
-| 보호 | AI DLP | SYMMETRA로 외부 AI에 가는 민감정보 보호 |
+| 발견 | AI Discovery | 직원 PC, 서버, 클라우드에서 Coding Agent, 사내 Agent, MCP 서버, 미승인 AI까지 찾아 하나의 목록으로 관리 |
+| 권한 | AI Identity | 기업 IdP와 연동해 Agent별 소유자를 정하고, 직원 권한 상한 안에서 필요한 권한만 부여 |
+| 점검 | AI-SPM | Agent에서 역할, 신원, 업무 자산으로 이어지는 경로를 그래프로 보고 불필요한 권한과 위험 경로 점검 |
+| 통제 | Security Gateway | 요청마다 필요한 도구와 파일 범위를 정하고, 범위를 벗어난 행동만 실행 전에 보류 |
+| 보호 | AI DLP | SYMMETRA가 민감정보를 문맥에 맞는 대체어로 바꿔 외부 AI에 보내고 사내에서 원문으로 복원 |
 
 > 야몽은 보안 때문에 AI 도입을 늦추지 않게 합니다.
 
